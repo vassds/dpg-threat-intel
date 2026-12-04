@@ -6404,7 +6404,6 @@ aguabias.com
 agvinfo.kollmorgen.com
 agxwhz.bloomingdales.sa
 ah-ha.com
-ahacdn.me
 ahachi.dietnavi.com
 ahachi.dreamdenki.jp
 ahalogy.com
@@ -40390,6 +40389,7 @@ sync.richaudience.com
 sync.shinobi.jp
 synccache.com
 syncingbridge.com
+synctrack.io
 synonymoussticks.com
 synthesizescarecrow.com
 syqhvv.vivense.com
@@ -43870,6 +43870,7 @@ tracking.dz.janssenmedicalcloud.me
 tracking.ecookie.fr
 tracking.edb.gov.sg
 tracking.eduscho.at
+tracking.effinity.fr
 tracking.ehrintelligence.com
 tracking.eloq.soa.org
 tracking.eloqua.homeimprovementleads.com
