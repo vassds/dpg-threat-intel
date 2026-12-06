@@ -5974,6 +5974,8 @@ adserver.virginmedia.com
 adserver.waggonerguide.com
 adserver.yahoo.com
 adserver01.de
+adserver1-images.backbeatmedia.com
+adserver1.backbeatmedia.com
 adserver1.mindshare.de
 adserver1.ogilvy-interactive.de
 adserver2.bluewin.ch
@@ -10178,6 +10180,7 @@ bulgaria.openapp.link
 bulgariarestaurant.openapp.link
 bulkbookstore.actonservice.com
 bullrunonline.info
+bullseye.backbeatmedia.com
 bullz-eye-ads.com
 bulozc.tui.be
 bum7.bymycar.fr
@@ -32069,6 +32072,7 @@ s.niagarafallsreview.ca
 s.niagarathisweek.com
 s.northbaynipissing.com
 s.northumberlandnews.com
+s.onlinharshmadia.com
 s.orangeville.com
 s.ourwindsor.ca
 s.parrysound.com
