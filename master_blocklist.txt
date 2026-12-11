@@ -5960,7 +5960,6 @@ adserver.redcpa.es
 adserver.reservoir-blog.com
 adserver.sanomawsoy.fi
 adserver.sciflicks.com
-adserver.scr.sk
 adserver.sevenload.com
 adserver.sharewareonline.com
 adserver.smgfiles.com
@@ -6923,6 +6922,7 @@ analytics.everythingstream.com
 analytics.evo.co.uk
 analytics.ext.go-tellm.com
 analytics.faceitanalytics.com
+analytics.falais.com
 analytics.faprika.net
 analytics.fatmedia.io
 analytics.favcy.com
@@ -27623,6 +27623,7 @@ montpalatin.handicap.fr
 moodlerooms.blackboard.com
 mookie1.com
 mooncrustpizza.com
+moonwager.com
 moorshoes.com
 mootermedia.com
 mopub.com
