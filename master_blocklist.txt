@@ -5812,6 +5812,7 @@ ads1.virtual-nights.com
 ads10.speedbit.com
 ads15.udc.advance.net
 ads180.com
+ads2-adnow.com
 ads2.clearchannel.com
 ads2.contentabc.com
 ads2.femmefab.nl
@@ -6025,6 +6026,7 @@ adservice.google.pl
 adservice.google.ru
 adservice.google.vg
 adserving.unibet.com
+adservingfactory.com
 adservingfront.com
 adservinginternational.com
 adservingml.com
@@ -15924,6 +15926,7 @@ events-ingestion-helpcenter.services.gorgias.help
 events-logs.doctolib.com
 events-ocu.zipify.com
 events-prod.autolist.com
+events-temp.artlist.io
 events-tracker.deliveroo.net
 events-us.freshsuccess.com
 events.accuity.com
@@ -45061,6 +45064,7 @@ tvkfms.nta.co.jp
 tvmtracker.com
 tvpixel.com
 tvppa.actonservice.com
+tvscipixel.com
 tvuaeb.taqi.com.br
 tw-go.experian.com
 tw.cx
