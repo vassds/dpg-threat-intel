@@ -7370,7 +7370,6 @@ analytics1.dillards.com
 analytics1.vdo.ai
 analytics2-3-meride-tv.akamaized.net
 analytics2-meride-tv.akamaized.net
-analyticsapi.happypancake.net
 analyticsapi.qogita.com
 analyticsbusiness.ing.ro
 analyticsehnwe.servicebus.windows.net
@@ -14207,7 +14206,6 @@ doppler-beacon.cbsivideo.com
 doppler-client-events.cbsivideo.com
 doppler-config.cbsivideo.com
 doppler-reporting.cbsivideo.com
-doqpm.click
 dorsalapp.com
 dotdotlab.com
 dotmetrics.net
@@ -28113,6 +28111,7 @@ newnet.qsrch.com
 newnudecash.com
 newopenx.detik.com
 newperspective.americanexpress.com
+news-bobeho.com
 news-cdn.site
 news-info.gcgfinancial.com
 news.azcapitoltimes.com
@@ -28645,7 +28644,6 @@ offers.gateway-lts450.com
 offers.hddistributors.com
 offers.jazelauto.com
 offers.la-z-boy.com
-offers.ltsc-has.com
 offers.storagepipe.com
 offgridcrops.com
 officestylist.com
@@ -32079,6 +32077,7 @@ s.niagarafallsreview.ca
 s.niagarathisweek.com
 s.northbaynipissing.com
 s.northumberlandnews.com
+s.ocado.com
 s.onlinharshmadia.com
 s.orangeville.com
 s.ourwindsor.ca
@@ -43622,6 +43621,7 @@ tracker.blutv.com
 tracker.bt.uol.com.br
 tracker.cauly.co.kr
 tracker.cdnbye.com
+tracker.clawodoo.com
 tracker.colatv88xb.cc
 tracker.comagic.ru
 tracker.curama.jp
