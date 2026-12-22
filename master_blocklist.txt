@@ -6528,6 +6528,7 @@ alapita.openapp.link
 alb.reddit.com
 albanychicago.advancedtech.com
 alchemist.go2cloud.org
+alchemyjewels.com
 alclick.com
 ald.aldautomotive.be
 alenty.com
@@ -6779,6 +6780,7 @@ analytics-stamp.confi.com.vc
 analytics-static.ugc.bazaarvoice.com
 analytics-tracker.thescore.com
 analytics-tracking.meetup.com
+analytics-v2.eip.telegraph.co.uk
 analytics-wcms.joins.net
 analytics-zone-1.api.leadfamly.com
 analytics.163.com
@@ -7516,6 +7518,7 @@ apcinfo.vertexstandard.com
 ape-tagit.timeinc.net
 apeagle.io
 apenterprise.io
+apeorganics.com
 aperio.leicabiosystems.com
 apfbrk.butorline.hu
 apharponloun.com
@@ -9513,6 +9516,7 @@ best-top.ro
 bestboundary.com
 bestbuy.7tiv.net
 bestbuy.actonservice.com
+bestcaradvice.com
 bestclimbers.net
 bestcoffeemachine.net
 bestgameads.com
@@ -9603,6 +9607,7 @@ bigfishapparel.com
 bigfocusnews.fr
 biggerbling.com
 bighornbasin.net
+bigpawdesigns.com
 bigpicframing.com
 bigreal.org
 bigwetbrush.com
@@ -10139,6 +10144,7 @@ brotherslocket.com
 brownboxgroup.com
 browndogmanor.com
 brownmouse.net
+browsecasts.com
 browser-http-intake.logs.datadoghq.com
 browser-http-intake.logs.datadoghq.eu
 browser-updater.yandex.net
@@ -12345,6 +12351,7 @@ cruntn.receno.com
 crvayw.kagunosato.com
 crwdcntrl.net
 cryo.socialblade.com
+cryptcal.com
 crypticgenius.com
 crypto-loot.org
 crypto.egghead.link
@@ -12472,6 +12479,7 @@ culturedcrayon.com
 culturedfeather.com
 cumbersomecarpenter.com
 cumbersomecloud.com
+cuppadoodle.com
 cups.republicoftea.com
 curated.fieldtest.cc
 curatedtea.com
@@ -12857,6 +12865,7 @@ dapperdiscussion.com
 darceybusselldirect.com
 darkartsyoga.com
 darklinear.net
+darkmeteor.com
 darngavel.com
 darrylbi.com
 dart.onjoyri.de
@@ -13634,6 +13643,7 @@ delete.atea.fi
 deleteme.intuit.com
 delicatecascade.com
 deliciousducks.com
+deliciousrev.com
 delightdriving.com
 delikoko.openapp.link
 delivery.email-pepipost.branch.rocks
@@ -13682,6 +13692,7 @@ desuscripcion.phg.palladiumhotelgroup.com
 detailedglue.com
 detailedgovernment.com
 detailedkitten.com
+detailmgr.com
 details.pella.com
 detectdinner.com
 detectdiscovery.com
@@ -14378,6 +14389,7 @@ dr6vcclmzwk74.cloudfront.net
 drabsize.com
 dragcal.com
 dragonbats.com
+dragonlace.net
 dragontamer.net
 dragzebra.com
 drainpaste.com
@@ -39716,6 +39728,7 @@ stats.multiplelenses.com
 stats.multiply.cloud
 stats.musicuniverse.education
 stats.myherocard.com
+stats.myibtimes.com
 stats.napaconnect.ca
 stats.navedislam.com
 stats.nddmed.com
