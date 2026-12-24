@@ -7303,6 +7303,7 @@ analytics.tsoftapps.com
 analytics.tufos.com.br
 analytics.turnertv.com
 analytics.tver.jp
+analytics.twitter.com
 analytics.ubs.com
 analytics.uhhospitals.org
 analytics.underarmour.com
@@ -8844,7 +8845,9 @@ authentic3d.actonservice.com
 authsmtp.happ.social
 auto-bannertausch.de
 auto-swiat.pl
+autoanew.com
 autoappearancetraining.com
+autoeffort.com
 autohits.dk
 autoimmunity.thermo.com
 autoimmunity.thermofisher.com
@@ -8859,6 +8862,7 @@ automationtest.pemco.com
 automotive-business.vodafone.com
 automotive.autodeskcommunications.com
 automotive.balluff.com
+autoowns.com
 autovista-fi.autovistagroup.com
 autovista-fr.autovistagroup.com
 autovista-se.autovistagroup.com
@@ -9317,6 +9321,7 @@ bannieres.wdmedia.net
 bans.adserver.co.il
 bans.bride.ru
 banstat.nadavi.net
+banyanweb.com
 bapages.carte-gr.total.fr
 barbarousbase.com
 barbarousnerve.com
@@ -9736,6 +9741,7 @@ blogtoplist.se
 blogtopsites.com
 bloomreach.co
 bloomsend.com
+bloomsfair.com
 blsoof.wirwinzer.de
 blue-rocket.actonservice.com
 blue.nbc4i.com
@@ -9823,6 +9829,7 @@ boelsl.lastijerasmagicas.com
 boersego-ads.de
 boewzj.meiji-jisho.com
 boffoadsapi.com
+bogusreality.com
 boiledegglabs.com
 boilingbeetle.com
 boilingcredit.com
@@ -9851,6 +9858,7 @@ boomtrain.com
 boost-my-pr.de
 boostbehavior.com
 booster.osnova.io
+boosterfunnel.com
 bopmkf.lolahome.es
 boqufs.2nn.jp
 boredcrown.com
@@ -10645,6 +10653,7 @@ cattell.loanzify.app
 cattlecommittee.com
 cauldronfest.com
 causecherry.com
+causeguru.com
 cautiouscherries.com
 cautiouscrate.com
 cautiouscredit.com
@@ -11461,6 +11470,7 @@ cognitiv.ai
 cogstate.actonservice.com
 cogxmr.travelplanet.pl
 cohesive.actonservice.com
+cohesivemind.com
 coin-hive.com
 coinhive.com
 cointraffic.io
@@ -11691,6 +11701,7 @@ community.axiscapital.com
 community.chpw.org
 community.fusesource.com
 community.keeperz.app
+commzen.com
 compactbanner.com
 compare.easyviaggio.com
 compare.easyviajar.com
@@ -14096,6 +14107,7 @@ discover2.secureforms.mcafee.com
 discoverorg.actonservice.com
 discreetfield.com
 discreetquarter.com
+discusfishinfo.com
 disneyplus.bn5x.net
 dispatchunique.com
 dispeldesign.com
@@ -14282,6 +14294,7 @@ docyjy.ryderwear.com
 dodgebugs.com
 doeeyeddear.com
 dogcollarfavourbluff.com
+doghunter.net
 doh.cq0.co
 dohmen.actonservice.com
 dollarbouquet.com
@@ -14909,6 +14922,7 @@ education.moodybible.org
 education.ricoh.ch
 education.ricoh.fr
 education.velocify.com
+educationbyte.com
 educationcar.com
 educationlink.clear360.com
 educontinua.javeriana.edu.co
@@ -16215,6 +16229,7 @@ exhibit.ubm-events.com
 exhibition.edm.globalsources.com
 exhibitsneeze.com
 eximius.epoise.com
+existholistic.com
 exit76.com
 exitachieve.myre.io
 exitblocked.com
@@ -16578,6 +16593,7 @@ finalizeforce.com
 finalleague.com
 finaloptics.com
 financefear.com
+financepunch.com
 financialeducation-info.uchicago.edu
 financialservices.nada.org
 financialservices.teranet.ca
@@ -16632,6 +16648,7 @@ fitgreatest.com
 fitnessmapper.com
 fitnesssponsor.com
 fitwithalpine.com
+fivebits.net
 fiveplusthree.com
 fivesidedsquare.com
 fiwinet.firmenwissen.com
@@ -16655,6 +16672,7 @@ fkupm8697t19.eyevolution.de
 fkwc.sfr.fr
 fkxlsc.fenix-store.com
 fl5dpe.oui.sncf
+flagsflyforever.com
 flairadscpc.com
 flakyfeast.com
 flameuncle.com
@@ -27296,6 +27314,7 @@ metrics.travelodge.com
 metrics.trendmicro.co.jp
 metrics.trendmicro.com
 metrics.trendyol.com
+metrics.tresorit.com
 metrics.trovix.com
 metrics.trucker.com
 metrics.tryg.dk
