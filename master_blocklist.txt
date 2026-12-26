@@ -5309,8 +5309,6 @@ ads-dev.pinterest.com
 ads-fr.spray.net
 ads-game-187f4.firebaseapp.com
 ads-img.mozilla.org
-ads-impressions.com
-ads-monitor.xyz
 ads-rdb.sol.no
 ads-solno.sol.no
 ads-tracking.beop.io
@@ -5814,7 +5812,6 @@ ads.yourfreedvds.com
 ads.youtube.com
 ads.yumenetworks.com
 ads.zdnet.com
-ads.zorvec.name
 ads1-adnow.com
 ads1.canoe.ca
 ads1.mediacapital.pt
@@ -6965,6 +6962,7 @@ analytics.fnbfremont.com
 analytics.fnni.com
 analytics.footballdb.com
 analytics.foresee.com
+analytics.formassembly.com
 analytics.formstack.com
 analytics.freemake.com
 analytics.freespee.com
@@ -7544,6 +7542,7 @@ api.bam-x.com
 api.bunzlaucastle.com
 api.cleverpush.com
 api.croct.io
+api.data.pt.mcclatchy.com
 api.digitalpiloten.org
 api.elasticemail.com
 api.elliehuxtable.com
@@ -8642,7 +8641,6 @@ asd.nl.bauhaus
 aseads.com
 asentech-dev.actonservice.com
 aserv.motorsgate.com
-asewlfjqwlflkew.com
 ashasafety.actonservice.com
 ashcroft.actonservice.com
 ashergroup.actonservice.com
@@ -8862,6 +8860,7 @@ automationtest.pemco.com
 automotive-business.vodafone.com
 automotive.autodeskcommunications.com
 automotive.balluff.com
+autoooze.com
 autoowns.com
 autovista-fi.autovistagroup.com
 autovista-fr.autovistagroup.com
@@ -10846,7 +10845,6 @@ check2.bankofscotland.co.uk
 check2.lloydsbank.co.uk
 check3.tiaa.org
 checkm8.com
-checkmyimp.com
 checkpointcharlie.heizung.de
 checkstat.nl
 cheerfulrange.com
@@ -11502,6 +11500,7 @@ collect.bannercrowd.net
 collect.cap.ch
 collect.chaordicsystems.com
 collect.cloudsponge.com
+collect.daangn.com
 collect.deel.com
 collect.elvia.ch
 collect.ezidox.com
@@ -12715,6 +12714,7 @@ d.wi-fi.ru
 d.xapcard.com
 d10lpsik1i8c69.cloudfront.net
 d11bdev7tcn7wh.cloudfront.net
+d142xaskhyz56v.cloudfront.net
 d169bbxks24g2u.cloudfront.net
 d16fk4ms6rqz1v.cloudfront.net
 d16hi2v1mh7lg7.cloudfront.net
@@ -14077,7 +14077,6 @@ discjockeys.net
 discopond.com
 discountclick.com
 discover-metrics.cloud.seek.com.au
-discover-tech.io
 discover.10play.com.au
 discover.absciex.com
 discover.absciex.com.cn
@@ -16230,6 +16229,7 @@ exhibition.edm.globalsources.com
 exhibitsneeze.com
 eximius.epoise.com
 existholistic.com
+existingwell.com
 exit76.com
 exitachieve.myre.io
 exitblocked.com
@@ -16307,6 +16307,7 @@ extraliner.com
 extralocker.com
 extramilefloorcare.ericksonbuilt.com
 extramonies.com
+extrataco.com
 extreme-dm.com
 extremetracking.com
 exuberantedge.com
@@ -16569,6 +16570,7 @@ fhvfd.com
 fi.on-channel.com
 fiawmk.empik.com
 fiber.zayo.com
+fictioncoop.com
 fiduciaryfirst.actonservice.com
 fieldconfig.com
 fieldhover.com
@@ -16593,6 +16595,7 @@ finalizeforce.com
 finalleague.com
 finaloptics.com
 financefear.com
+financegrab.com
 financepunch.com
 financialeducation-info.uchicago.edu
 financialservices.nada.org
@@ -16730,6 +16733,7 @@ fluxdecor.com
 fly.caljetelite.com
 flycast.com
 flyflightstar.com
+flyrighttees.com
 flystranger.com
 flysupercars.com
 flyyoung.net
@@ -16754,6 +16758,7 @@ fnoqgg.roninwear.com
 fnvma.milanuncios.com
 foamybox.com
 focalvocabulary.com
+focusedrider.com
 focusfitwear.com
 fog.pixual.co
 fokbrd.impo.ch
@@ -16852,6 +16857,7 @@ forms.xtralis.com
 forms2.vistage.com
 forpci3.siege-corp.com
 fortbeach.com
+forthsocial.com
 fortunatemark.com
 fortyninemaps.com
 forwardslashetc.com
@@ -17024,8 +17030,10 @@ fridaymarketing.actonservice.com
 friedone.com
 friendlycrayon.com
 friendlyfold.com
+friendlylook.com
 friends.hyll.com
 frightenedpotato.com
+friskyfever.com
 frog.editorx.com
 frog.yuanfudao.com
 frogator.com
@@ -17091,6 +17099,7 @@ fufoir.aif.ru
 fuicmy.hana-mail.jp
 fujifilmdb.fujifilmdiosynth.com
 fullerton-app.hotdoc.com.au
+fullpeek.com
 fullrestore.net
 fullstory.com
 fulmar.net.anwalt.de
@@ -17098,12 +17107,15 @@ fumblingform.com
 functionalclam.com
 functionalcrown.com
 functionalfeather.com
+fundguidebook.com
 fundraising.centuryresources.com
+fundsrevealed.com
 funklicks.com
 funkpit.com
 funnelbox.actonservice.com
 funnelserv.systems
 funnelytics.io
+funnyhobby.com
 funoverbored.com
 funoverflow.com
 funpageexchange.com
@@ -17263,6 +17275,7 @@ gangador.fr
 ganges.imagine-inc.com
 ganon.yahoo.com
 gardenovens.com
+garterbox.com
 garvum.julesb.co.uk
 gas-sensing.spec-sensors.com
 gaslessgrapes.com
@@ -17636,6 +17649,7 @@ globalbanking.wolterskluwer.com
 globalcommunications.sc.com
 globale-analytics-sdk.global-e.com
 globaleloqua.americanexpress.com
+globalgloss.com
 globalismedia.com
 globallearningsystems.actonservice.com
 globalmed.actonservice.com
@@ -23328,6 +23342,8 @@ log.ren.tv
 log.rhythmtowers.com
 log.rutube.ru
 log.seekda.com
+log.shortbread.analytics.console.aws.a2z.com
+log.shortbread.console.api.aws
 log.sina.cn
 log.snapdeal.com
 log.strawpoll.com
@@ -23614,6 +23630,7 @@ lrnetherlands.wolterskluwer.com
 lrp7.carrefour-banque.fr
 lrpoland.wolterskluwer.com
 lrslovakia.wolterskluwer.com
+ls.dycdn.net
 ls.hit.gemius.pl
 lsdm.co
 lsixuz.agrifournitures.fr
@@ -23972,6 +23989,7 @@ mandrillapp.com
 mandrillapp.zola.com
 mangamad.com
 manilazoo.com
+mansempire.com
 mantisadnetwork.com
 manufacturing.autodeskcommunications.com
 manydiamonds.com
@@ -28010,7 +28028,6 @@ mtrs.cooecfluor.com
 mtrs.fluor.com
 mtrs.fluorconstructors.com
 mtrs.fluoruniversity.com
-mtrtb.com
 mtuqnl.roomys-webstore.jp
 mtvgxt.partirpascher.com
 mtvnbq.infopraca.pl
@@ -28165,7 +28182,6 @@ mythweaver.net
 mytop-in.net
 mytrafficads.com
 myvisualiq.net
-myweb3id.io
 mywebpage.ni.com
 myxuak.mir-kubikov.ru
 mzbcdn.net
@@ -28441,6 +28457,7 @@ newtopsites.com
 nex.163.com
 nexac.com
 nexage.com
+nextfemale.com
 nextsmarty.com
 nexttopchef.com
 nexus.firecrown.com
@@ -30293,7 +30310,6 @@ plans.fundtherebuild.com
 plantcourse.com
 plantscafe.net
 plas.imfeld.dev
-platc-tester.com
 platform.iteratehq.com
 platformsolutions.shutterstock.com
 plau.artemsyzonenko.com
@@ -30570,6 +30586,7 @@ portopopo.fr
 pos.baidu.com
 posgrados-unisabana-edu-co-1207474081.p04.elqsandbox.com
 posgrados.unisabana.edu.co
+poshtubs.com
 possessivebucket.com
 possibilities.theajinetwork.com
 possibleboats.com
@@ -30726,6 +30743,7 @@ private.roche.com
 private.wccftech.com
 privatecash.com
 privateclient.hubinternational.com
+privyrecords.com
 prkvlr.camper.com
 prmtracking.com
 prnzxf.glamira.se
@@ -31592,6 +31610,7 @@ redbricksoap.com
 redclassic.actonservice.com
 redditstream.arborapps.io
 reddwarf.till-sanders.de
+redefinethe.net
 redexecs.com
 redirect.appmetrica.yandex.com
 redirect.at
@@ -32123,6 +32142,7 @@ ros3d4dbs3px.salud-masculina.info
 rose.ixbt.com
 roseincome.com
 rotabanner.com
+rotproof.com
 rottenray.com
 roughroll.com
 roulette.abzorbagames.com
@@ -33240,6 +33260,7 @@ scratchsofa.com
 screechingfurniture.com
 screechingstocking.com
 screechingstove.com
+screenandhire.com
 screenphotos.com
 scribblestring.com
 scribe.wongnai.com
@@ -34302,6 +34323,7 @@ show.decorex.com
 show.kbb.co.uk
 showads.pubmatic.com
 showcase.inhaabit.com
+showntour.com
 showsteel.com
 shqmetrics.sony.com
 shredform.com
@@ -37658,6 +37680,7 @@ smuengage.smu.edu.sg
 smwvlc.intermixonline.com
 smxmlr.shimojima.jp
 smy.iheart.com
+snackmittens.com
 snacksalive.com
 snacktoken.com
 snakenecklace.com
@@ -38197,6 +38220,7 @@ sphc.caring4cancer.com
 spicesonwheels.com
 spicevikings.com
 spicyframes.com
+spicyprints.com
 spidersboats.com
 spiffymachine.com
 spigte.shopee.tw
@@ -40456,6 +40480,7 @@ summary.bookoffonline.co.jp
 summary.instaread.co
 summerhamster.com
 summerobject.com
+summerroofer.com
 summit.edm.globalsources.com
 sumo.com
 sumome.com
@@ -42020,6 +42045,7 @@ themangotea.com
 theme.echovisuals.com
 themegoats.com
 themepicker.com
+themerun.com
 themexdeco.net
 themoneytizer.com
 thepetcube.com
@@ -42410,6 +42436,8 @@ toolcapital.com
 toolforthought.com
 tools.ricoh.co.uk
 tools.ricoh.de
+tools.shortbread.analytics.console.aws.a2z.com
+tools.shortbread.panorama.console.api.aws
 toolsforvip.com
 toonboom.actonservice.com
 toonboomanimation.actonservice.com
@@ -46651,6 +46679,7 @@ voicefive.com
 voicepins.com
 voicevegetable.com
 voicewinds.com
+voidcolor.com
 voidgoo.com
 voiply.actonservice.com
 vois.vodafone.com
@@ -47462,6 +47491,7 @@ worker-app-staging.buildforce.com
 worker-app.buildforce.com
 workforcetrends.advancedtech.com
 workhorsefunds.com
+workingeagle.com
 workoperation.com
 workplace.ricoh.de
 workplace.ricoh.ie
